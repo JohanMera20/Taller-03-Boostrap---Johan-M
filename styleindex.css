@@ -1,0 +1,140 @@
+/* === RESETEO GENERAL === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  background-color: #000;
+  color: #fff;
+  overflow-x: hidden; /* evita la franja blanca horizontal */
+  font-family: Arial, sans-serif;
+}
+
+/* === MENÚ LATERAL === */
+.menu-lateral {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background-color: #000; /* 👈 completamente negro */
+  border-right: 2px solid orange;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.menu-lateral h2 {
+  color: orange;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.menu-lateral ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-lateral li {
+  margin: 15px 0;
+}
+
+.menu-lateral a {
+  color: orange;
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  padding: 8px;
+  border-radius: 5px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.menu-lateral a:hover,
+.menu-lateral a.activo {
+  background-color: orange;
+  color: #000;
+}
+
+/* === CONTENIDO PRINCIPAL === */
+#hero,
+#info,
+footer {
+  margin-left: 240px; /* espacio para el menú lateral */
+  padding: 20px;
+}
+
+/* === SECCIÓN HERO === */
+#hero {
+  background-image: url('https://images.unsplash.com/photo-1663568399694-fa3ee4fbb972?ixlib=rb-4.1.0&auto=format&fit=crop&w=3000&q=60');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 120px 20px;
+  color: white;
+}
+
+#hero h1 {
+  color: orange;
+  font-size: 2rem;
+  text-shadow: 2px 2px 8px rgb(133, 120, 120);
+}
+
+/* === SECCIÓN INFO === */
+#info {
+  background-color: #111;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#info h2 {
+  color: orange;
+  margin-bottom: 15px;
+}
+
+#info p {
+  max-width: 700px;
+  margin: 10px auto;
+  color: white;
+  line-height: 1.6;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: #000;
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid orange;
+  color: white;
+}
+
+/* === RESPONSIVE (para pantallas pequeñas) === */
+@media (max-width: 768px) {
+  .menu-lateral {
+    position: relative;
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 2px solid orange;
+  }
+
+  #hero,
+  #info,
+  footer {
+    margin-left: 0; /* quita el espacio lateral en móviles */
+  }
+
+  .menu-lateral ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .menu-lateral li {
+    margin: 10px;
+  }
+}
+
+
